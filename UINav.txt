@@ -1,0 +1,1 @@
+<div class="navbar">(link: "課程目標")[(goto:"課程目標")] • (link: "認識生詞")[(goto:"認識生詞")] • (link:"遊戲首頁")[(goto:"遊戲首頁")]• (link:"記憶遊戲")[(goto:"記憶遊戲")] </div>

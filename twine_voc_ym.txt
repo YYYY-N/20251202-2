@@ -1,0 +1,93 @@
+{
+(set: $lessonID to "逛夜市")
+
+(set: $vocab-all to (array:
+(datamap:"hanzi","逛","pinyin","guàng","def","to stroll; to browse","tag","V"),
+(datamap:"hanzi","忽然","pinyin","hūrán","def","suddenly","tag","Adv"),
+(datamap:"hanzi","小吃","pinyin","xiǎochī","def","snack; street food","tag","N"),
+(datamap:"hanzi","出口","pinyin","chūkǒu","def","exit","tag","N"),
+(datamap:"hanzi","剛","pinyin","gāng","def","just; a short while ago","tag","Adv"),
+(datamap:"hanzi","姓","pinyin","xìng","def","surname","tag","V/N"),
+(datamap:"hanzi","就","pinyin","jiù","def","then; right away","tag","Adv"),
+(datamap:"hanzi","各","pinyin","gè","def","each; every","tag","Det"),
+(datamap:"hanzi","殺價","pinyin","shājià","def","to bargain","tag","V"),
+(datamap:"hanzi","招牌","pinyin","zhāopái","def","signboard; signature dish","tag","N"),
+(datamap:"hanzi","遊客","pinyin","yóukè","def","tourist","tag","N"),
+(datamap:"hanzi","豆腐","pinyin","dòufu","def","tofu","tag","N"),
+(datamap:"hanzi","炸","pinyin","zhá","def","to deep-fry","tag","V"),
+(datamap:"hanzi","雞排","pinyin","jīpái","def","chicken cutlet","tag","N"),
+(datamap:"hanzi","香","pinyin","xiāng","def","fragrant; tasty","tag","A"),
+(datamap:"hanzi","習慣","pinyin","xíguàn","def","habit; to be used to","tag","N/V"),
+(datamap:"hanzi","糖","pinyin","táng","def","sugar","tag","N"),
+(datamap:"hanzi","選","pinyin","xuǎn","def","to choose","tag","V"),
+(datamap:"hanzi","無","pinyin","wú","def","none; without","tag","Det"),
+(datamap:"hanzi","加","pinyin","jiā","def","to add","tag","V"),
+(datamap:"hanzi","冰塊","pinyin","bīngkuài","def","ice cubes","tag","N"),
+(datamap:"hanzi","推薦","pinyin","tuījiàn","def","to recommend","tag","V"),
+(datamap:"hanzi","辣","pinyin","là","def","spicy","tag","A"),
+(datamap:"hanzi","酸","pinyin","suān","def","sour","tag","A"),
+(datamap:"hanzi","鹹","pinyin","xián","def","salty","tag","A"),
+(datamap:"hanzi","苦","pinyin","kǔ","def","bitter","tag","A"),
+(datamap:"hanzi","聞","pinyin","wén","def","to smell","tag","V"),
+(datamap:"hanzi","討厭","pinyin","tǎoyàn","def","to dislike; annoying","tag","V/A"),
+(datamap:"hanzi","其實","pinyin","qíshí","def","actually","tag","Adv"),
+(datamap:"hanzi","試","pinyin","shì","def","to try; to taste","tag","V"),
+(datamap:"hanzi","臭豆腐","pinyin","chòudòufu","def","stinky tofu","tag","N"),
+(datamap:"hanzi","蚵仔煎","pinyin","ézǎijiān","def","oyster omelet","tag","N"),
+(datamap:"hanzi","特別","pinyin","tèbié","def","special; especially","tag","A/Adv")
+))
+
+(set: $vocab-food to (array:
+(datamap:"hanzi","小吃","pinyin","xiǎochī","def","snack; street food","tag","N"),
+(datamap:"hanzi","招牌","pinyin","zhāopái","def","signboard; signature dish","tag","N"),
+(datamap:"hanzi","豆腐","pinyin","dòufu","def","tofu","tag","N"),
+(datamap:"hanzi","炸","pinyin","zhá","def","to deep-fry","tag","V"),
+(datamap:"hanzi","雞排","pinyin","jīpái","def","chicken cutlet","tag","N"),
+(datamap:"hanzi","糖","pinyin","táng","def","sugar","tag","N"),
+(datamap:"hanzi","冰塊","pinyin","bīngkuài","def","ice cubes","tag","N"),
+(datamap:"hanzi","臭豆腐","pinyin","chòudòufu","def","stinky tofu","tag","N"),
+(datamap:"hanzi","蚵仔煎","pinyin","ézǎijiān","def","oyster omelet","tag","N"),
+(datamap:"hanzi","無","pinyin","wú","def","none; without","tag","Det"),
+(datamap:"hanzi","加","pinyin","jiā","def","to add","tag","V"),
+))
+
+(set: $vocab-taste to (array:
+(datamap:"hanzi","辣","pinyin","là","def","spicy","tag","A"),
+(datamap:"hanzi","酸","pinyin","suān","def","sour","tag","A"),
+(datamap:"hanzi","鹹","pinyin","xián","def","salty","tag","A"),
+(datamap:"hanzi","苦","pinyin","kǔ","def","bitter","tag","A"),
+(datamap:"hanzi","聞","pinyin","wén","def","to smell","tag","V"),
+(datamap:"hanzi","試","pinyin","shì","def","to try; to taste","tag","V"),
+(datamap:"hanzi","特別","pinyin","tèbié","def","special; especially","tag","A/Adv")
+(datamap:"hanzi","討厭","pinyin","tǎoyàn","def","to dislike; annoying","tag","V/A"),
+(datamap:"hanzi","香","pinyin","xiāng","def","fragrant; tasty","tag","A"),
+
+))
+
+(set: $vocab-other to (array:
+(datamap:"hanzi","逛","pinyin","guàng","def","to stroll; to browse","tag","V"),
+(datamap:"hanzi","忽然","pinyin","hūrán","def","suddenly","tag","Adv"),
+(datamap:"hanzi","出口","pinyin","chūkǒu","def","exit","tag","N"),
+(datamap:"hanzi","剛","pinyin","gāng","def","just; a short while ago","tag","Adv"),
+(datamap:"hanzi","姓","pinyin","xìng","def","surname","tag","V/N"),
+(datamap:"hanzi","就","pinyin","jiù","def","then; right away","tag","Adv"),
+(datamap:"hanzi","各","pinyin","gè","def","each; every","tag","Det"),
+(datamap:"hanzi","殺價","pinyin","shājià","def","to bargain","tag","V"),
+(datamap:"hanzi","其實","pinyin","qíshí","def","actually","tag","Adv"),
+(datamap:"hanzi","選","pinyin","xuǎn","def","to choose","tag","V"),
+(datamap:"hanzi","習慣","pinyin","xíguàn","def","habit; to be used to","tag","N/V"),
+(datamap:"hanzi","推薦","pinyin","tuījiàn","def","to recommend","tag","V"),
+(datamap:"hanzi","遊客","pinyin","yóukè","def","tourist","tag","N"),
+))
+
+
+(set: $textParas to (array:
+"建置中"
+))
+(set: $progress to (datamap:"vocab",0,"pattern",0,"text",0,"practice",0))
+(set: $score to (datamap:"vocab",0,"pattern",0,"text",0,"practice",0))
+(set: $seenVocab to (dataset:))
+(set: $wrongBank to (dataset:))
+(set: $notes to "")
+
+}

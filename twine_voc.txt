@@ -1,0 +1,17 @@
+{
+(set: $lessonID to "逛夜市")
+(set: $vocab to (array:
+(datamap:"hanzi","逛","pinyin","guàng","def","to stroll; to browse","tag","V"),
+(datamap:"hanzi","忽然","pinyin","hūrán","def","suddenly","tag","Adv"),
+(datamap:"hanzi","小吃","pinyin","xiǎochī","def","snack; street food","tag","N"),
+))
+(set: $textParas to (array:
+"建置中"
+))
+(set: $progress to (datamap:"vocab",0,"pattern",0,"text",0,"practice",0))
+(set: $score to (datamap:"vocab",0,"pattern",0,"text",0,"practice",0))
+(set: $seenVocab to (dataset:))
+(set: $wrongBank to (dataset:))
+(set: $notes to "")
+
+}
